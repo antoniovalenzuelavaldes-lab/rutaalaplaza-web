@@ -3246,5 +3246,65 @@
     "Consulta los ejercicios y su valoración en el anexo correspondiente de la convocatoria."
    ]
   }
+ },
+ {
+  "id": "uca-tecnico-especialista-de-pi-2026-12-11",
+  "nombre": "Técnico Especialista de Conserjería",
+  "organismo": "Universidad de Cádiz",
+  "ambito": "Andalucía",
+  "estado": "preparacion",
+  "tipo": "Personal laboral",
+  "turno": "Promoción interna",
+  "grupo": "",
+  "plazas": "4 plazas",
+  "convocatoria": "BOJA del 11 de diciembre de 2026",
+  "publicado": "2026-12-11",
+  "examen": "Fecha del primer ejercicio por publicar (se anunciará con la lista de personas admitidas)",
+  "enlace": {
+   "t": "Convocatoria en el BOJA",
+   "u": "https://www.juntadeandalucia.es/boja/2026/238/44"
+  },
+  "claves": [
+   "tecnico especialista de conserjeria"
+  ],
+  "auto": true,
+  "plazoFin": "2027-01-05",
+  "plazoNota": "15 días hábiles desde el día siguiente a la publicación en el BOJA; la fecha de cierre es aproximada. Ficha creada automáticamente el 11 de diciembre de 2026 a partir del texto oficial: comprueba los datos en la convocatoria.",
+  "programa": {
+   "nota": "Programa del anexo de la convocatoria (17 temas), extraído automáticamente del texto oficial: consulta el anexo para ver el enunciado completo.",
+   "bloques": [
+    {
+     "titulo": "Bloque General",
+     "temas": [
+      "Ley 1/2026, de 20 de febrero, Universitaria para Andalucía: Disposiciones Generales. Creación y Reconocimiento de Universidades. Docencia, Investigación y Transferencia de Conocimiento. Estudiantado. Personal Técnico, de Gestión y de Administración y Servicios. Estructura de las Universidades y Gobernanza de las Universidades Públicas.",
+      "IV Convenio Colectivo del Personal Laboral de las Universidades Públicas de Andalucía. Normas de organización del trabajo: principios generales y clasificación profesional. Régimen disciplinario. La regulación en el convenio de la prevención de riesgos laborales.",
+      "Código ético de la Universidad de Cádiz (Código Peñalver)."
+     ]
+    },
+    {
+     "titulo": "Bloque Específico",
+     "temas": [
+      "Atención al usuario. Técnicas asertivas de atención al público: habilidades básicas y comunicación interpersonal.",
+      "Información básica al usuario I. Servicios de interés para el estudiante: creación de cuenta de correo electrónico; gestión de la tarjeta universitaria; cambio de contraseña; otros servicios interés.",
+      "Información básica al usuario II. Servicios de interés para la comunidad universitaria: Principales contenidos de la web institucional de la Universidad de Cádiz. La Sede Electrónica de la Universidad: Concepto de registro electrónico. Sistemas de identificación digital: Certificado digital, DNI electrónico y sistema Cl@ve (conceptos básicos de uso).",
+      "Atención a puntos de información. La aplicación CAU: Funcionamiento y servicios ofertados. Normativa reguladora del «Buzón de Atención al Usuario de la Universidad de Cádiz» (BAU).",
+      "Herramientas de Ofimática Básica: Procesadores de texto (Microsoft Word/ LibreOffice Writer): Creación y edición de documentos básicos. Formato de texto y plantillas sencillas. Hojas de cálculo (Microsoft Excel/ ibreOffice Calc). Navegadores web (Chrome, Firefox, Edge). Correo electrónico: redacción, envío y recepción de correos, archivos adjuntos.",
+      "Seguridad informática básica a nivel usuario. Ley orgánica 3/2018 de Protección de Datos Personales y garantía de los derechos digitales: Principios de protección de datos, derechos de las personas y responsable y encargado del tratamiento.",
+      "Apoyo en el uso de medios audiovisuales. Descripción y mantenimiento básico del equipamiento audiovisual de la Universidad de Cádiz: retroproyector, video proyector, televisión, vídeo, sistema de sonido y microfonía, operación básica en videoconferencia con Google Meet. Identificación de las averías más habituales. Resolución de pequeñas incidencias.",
+      "Ley 31/1995, de Prevención de Riesgos Laborales: objeto, ámbito de aplicación y definiciones; derechos y obligaciones.",
+      "Actuaciones en materia de primeros auxilios. Actuación ante quemaduras, electrocución, traumatismos y hemorragias. Obstrucción de vías aéreas por cuerpo extraño. Reanimación cardiopulmonar y uso del desfibrilador externo semiautomático (DESA). Pautas básicas ante desmayos, crisis convulsivas y urgencias comunes.",
+      "Planes de Autoprotección de centros y edificios: Elementos básicos. Funciones y responsabilidades del personal de conserjería en el Plan de Emergencia: sistemas de detección, alarma, evacuación y puntos de encuentro. Actuación ante emergencias: detección de incendios y uso de extintores.",
+      "Nociones básicas de Protocolo universitario: definiciones básicas y ordenación protocolaria de actos académicos.",
+      "Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres. Objeto y ámbito de la Ley. El principio de igualdad y la tutela contra la discriminación. El principio de igualdad en el empleo público: Criterios de actuación de las Administraciones Públicas. Prevención e intervención frente al acoso sexual y sexista en la UCA.",
+      "Lenguaje inclusivo en las administraciones públicas.",
+      "Inglés aplicado a las funciones de conserjería: Expresiones habituales de atención al público, saludo y despedida. Recepción, identificación y orientación de usuarios y visitantes en el edificio. Información sobre horarios, dependencias y servicios. Pautas de comunicación telefónica básica. Gestión de situaciones de queja o incidencias comunes en el idioma."
+     ]
+    }
+   ],
+   "ejercicios": [
+    "Primer ejercicio. De carácter teórico, consistirá en contestar un cuestionario con un máximo de 90 preguntas, con respuestas múltiples, siendo sólo una de ellas la correcta, basado en el contenido del programa del Anexo II. El tiempo máximo para la realización de este ejercicio será de 90 minutos.",
+    "Segundo ejercicio. Tendrá carácter práctico. Consistirá en la resolución de uno o varios supuestos prácticos relacionados con las funciones de la categoría y programa de las bases, a realizar por escrito y/o mediante el uso de las herramientas, máquinas, tecnología y técnicas relacionadas con las funciones del puesto de trabajo…"
+   ]
+  }
  }
 ]
